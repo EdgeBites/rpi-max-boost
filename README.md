@@ -295,13 +295,9 @@ any existing `rpi_max_boost` or `rpi-max-boost` instance at startup. Use
 
 | Path | Purpose |
 |---|---|
-| `rpi-max-boost.c` | Daemon source |
+| `rpi-max-boost.c` | Daemon source (includes the built-in power table) |
 | `Makefile` | Build and install rules |
 | `rpi-max-boost.service` | Hardened systemd unit |
-| `power_cal.py` | Measure VDD_CORE power across frequency and load |
-| `uv_test.py` | Characterise under-voltage events under load |
-| `build_power_table.py` | Build a power calibration CSV from raw measurements |
-| `update_builtin_table.py` | Update `builtin_power_points[]` in the C source |
 
 ## Build
 
