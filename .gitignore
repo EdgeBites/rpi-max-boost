@@ -1,0 +1,8 @@
+rpi-max-boost
+rpi-max-boost-musl
+__pycache__/
+*.pyc
+*.o
+*.swp
+*~
+.DS_Store
